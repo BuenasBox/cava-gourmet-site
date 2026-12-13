@@ -183,7 +183,7 @@ Use naturally, never force, never repeat more than once per page:
 
 ```html
 <!-- Core SEO -->
-<title>[Unique · 50–60 chars · Primary keyword + CAVA Vinoteca]</title>
+<title>[Unique · 50–60 chars · Primary keyword + CAVA Gourmet Market]</title>
 <meta name="description"
   content="[Unique · 140–160 chars · Intent-driven · No generic filler]">
 <link rel="canonical" href="https://www.cavagourmet.com/[slug]/">
@@ -199,7 +199,7 @@ Use naturally, never force, never repeat more than once per page:
   content="https://www.cavagourmet.com/Assets/images/[relevant-image]">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CR">
-<meta property="og:site_name" content="CAVA Vinoteca">
+<meta property="og:site_name" content="CAVA Gourmet Market">
 ```
 
 ### Heading rules
@@ -252,7 +252,7 @@ Use consistently. Do not alter core fields:
   "@type": "LocalBusiness",
   "@id": "https://www.cavagourmet.com/#business",
   "name": "CAVA Gourmet Market",
-  "alternateName": "CAVA Vinoteca",
+  "alternateName": ["Cava PZ Vinoteca", "Cavapz Vinoteca", "CAVA Gourmet Market", "Cava Gourmet", "cavapz"],
   "url": "https://www.cavagourmet.com",
   "telephone": "+50686325260",
   "address": {

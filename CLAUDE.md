@@ -1,6 +1,6 @@
 # CAVA Gourmet · Project Memory
 
-Este repositorio pertenece al sitio web de CAVA Gourmet Market / CAVA Vinoteca,
+Este repositorio pertenece al sitio web de CAVA Gourmet Market (variante social: Cava PZ Vinoteca, @cavapz),
 ubicado en Pérez Zeledón, Zona Sur, Costa Rica.
 Hosted en Vercel + Cloudflare · https://www.cavagourmet.com
 
@@ -169,8 +169,20 @@ Usar con criterio, sin forzar ni repetir en exceso:
 
 ## Entidades principales
 
-### CAVA Gourmet Market / CAVA Vinoteca
+### CAVA Gourmet Market
 Entidad de negocio local en Pérez Zeledón, Costa Rica.
+
+**Nombre canónico (decidido por Erick el 2026-12-13):** "CAVA Gourmet Market" en
+schema `name`, `og:site_name`, títulos, H1, pie y manifiesto. En el Perfil de
+Empresa de Google se escribe "Cava Gourmet Market" (Google no admite palabras en
+mayúsculas completas). Razón social solo en `legalName`: CAVA Gourmet Market
+Internacional S.R.L. Variante social: "Cava PZ Vinoteca", ligada al alias
+@cavapz; va solo en `alternateName` y en redes. "CAVA Vinoteca" es nombre
+histórico: solo en `alternateName`, nunca como nombre visible. No usar "CAVA"
+solo como `name` (colisiona con la cadena CAVA de EE. UU. y con el espumoso Cava).
+`alternateName` del negocio, el WebSite y la Organization:
+`["Cava PZ Vinoteca", "Cavapz Vinoteca", "CAVA Vinoteca", "Cava Gourmet", "cavapz"]`.
+
 Asociada a: vino, experiencias, hospitality, gourmet market, after office,
 eventos privados, catas, cultura del vino.
 No asociar a: producción de vino, winery, viñedo.
@@ -201,13 +213,13 @@ editorialmente en el CAVA Journal y digitalmente en cavagourmet.com.
 - Relación: Nazareth Padilla Montero es la persona y la entidad formal;
   Nazareth Wine Journey es su identidad editorial/digital bajo la cual publica
   contenido, construye audiencia y se posiciona como autoridad del vino.
-- Asociada a: CAVA Gourmet Market, CAVA Vinoteca, CAVA Journal.
+- Asociada a: CAVA Gourmet Market, CAVA Journal.
 - No crear URL ni schema de entidad separado para Nazareth Wine Journey;
   la URL canónica de persona es `/nazareth`.
 - En schema JSON-LD y referencias formales: usar "Nazareth Padilla Montero".
 - En menciones de handles sociales y contextos editoriales informales: usar
   "@nazarethwinejourney".
-- No confundir ni fusionar con CAVA Vinoteca ni con CAVA Journal —
+- No confundir ni fusionar con CAVA Gourmet Market ni con CAVA Journal —
   son entidades distintas aunque relacionadas.
 
 ### Pérez Zeledón / Zona Sur / Costa Rica
@@ -361,8 +373,8 @@ en el grafo de producción y fragmenta el Knowledge Graph.**
 {
   "@type": ["WineStore", "FoodEstablishment", "TouristAttraction"],
   "@id": "https://www.cavagourmet.com/#cava-vinoteca",
-  "name": "CAVA Vinoteca",
-  "alternateName": ["CAVA Gourmet Market", "Cava Gourmet"],
+  "name": "CAVA Gourmet Market",
+  "alternateName": ["Cava PZ Vinoteca", "Cavapz Vinoteca", "CAVA Vinoteca", "Cava Gourmet", "cavapz"],
   "url": "https://www.cavagourmet.com",
   "telephone": "+50686325260",
   "address": {
@@ -387,7 +399,8 @@ en el grafo de producción y fragmenta el Knowledge Graph.**
 {
   "@type": "Organization",
   "@id": "https://www.cavagourmet.com/#organization",
-  "name": "CAVA Gourmet Market Internacional S.R.L.",
+  "name": "CAVA Gourmet Market",
+  "legalName": "CAVA Gourmet Market Internacional S.R.L.",
   "url": "https://www.cavagourmet.com"
 }
 ```
