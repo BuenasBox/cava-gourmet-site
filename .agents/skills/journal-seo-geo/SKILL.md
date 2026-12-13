@@ -122,7 +122,7 @@ Rules:
 
 Choose the main entity reinforced:
 
-- CAVA Gourmet Market / CAVA Vinoteca
+- CAVA Gourmet Market (variante social: Cava PZ Vinoteca)
 - Nazareth Padilla Montero
 - Nazareth Wine Journey
 - Perez Zeledon / Zona Sur
